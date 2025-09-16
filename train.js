@@ -3,7 +3,7 @@ import * as cheerio from 'cheerio';
 import fs from 'fs/promises';
 
 const WIKI_RANDOM_URL = 'https://id.m.wikipedia.org/wiki/Istimewa:Halaman_sembarang';
-const JUMLAH_ARTIKEL = 100;
+const JUMLAH_ARTIKEL = 5000;
 const UKURAN_NGRAM = 3;
 const UKURAN_BATCH = 5; 
 const FILE_MODEL = 'model.json';
