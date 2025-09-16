@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "start.js",
+      "use": "@vercel/node",
+      "config": {
+        "includeFiles": [
+          "model.json",
+          "corpus.json"
+        ]
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "start.js"
+    }
+  ]
+}
